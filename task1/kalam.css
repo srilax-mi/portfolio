@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Libre Baskerville", serif;
+}
+.main{
+    background-image: url(./3079086.webp);
+    width: 100%;
+    height: 1000px;
+    background-size: cover;
+    background-position: center;
+    height: 1000px;
+}
+.logo{
+    width: 100px;
+    margin: 10px;
+    
+}
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+    margin: auto;
+    height: 50px;
+}
+ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 5px;
+    margin-right: 50px;
+
+
+}
+ul li a{
+    text-decoration: none;
+    font-weight: bold;
+
+}
+ul li a:hover{
+    color:rgb(247, 155, 114);
+}
+.info{
+    margin-top:1%;
+    margin-left: 800px;
+    padding: 10%;
+    padding-right: 60%;
+    padding-left: 0;
+    
+}
+
+.info span{
+    color:red;
+    font-size: 3opx;
+}
+pre{
+    text-decoration: underline;
+    margin: 5px;
+}
+.image{
+    width: 27%;
+    height: 53%;
+    position: absolute;
+    bottom: 35%;
+    right: 100px;
+}
+.image img{
+    position: absolute;
+    height: 100%;
+    bottom: 0%;
+    left: 30%;
+    transform: translate(-55%);
+    transition: left 2s ease;
+}
+.image:hover .prsn {
+    left: 55%;
+}
+.h2{
+    text-align: center;
+    background-color:rgb(42, 71, 89);
+    color:white;
+    margin: 5px;
+}
+.box{
+    background-color:rgb(221, 221, 221);
+    justify-content: space-between;
+}
+.box img{
+    width: 650px;
+    margin-left: 50px;
+    margin-top:50px ;
+    padding: 1px;
+}
+.box img:hover{
+    scale: 1.05;
+    border: 2px ridge rgb(96, 19, 155);
+    
+}
+.row{
+    display: flex;
+    margin: 5px;
+    justify-content: space-around;
+}
+.col{
+    width: 400px;
+    height: 600px;
+    border: 3px groove rgb(152, 115, 206);
+    padding: 10px;
+    background: linear-gradient(rgb(10, 59, 101)30%,rgb(82, 128, 133)70%);
+    background-size: 100% 200%;
+    transition: transform 0.3s ease;
+    color:rgb(10, 59, 101) ;
+}
+.col:hover{
+    background-position: bottom;
+}
+.col img{
+    width:300px ;
+}
+.col h4{
+    margin: 10px;
+    text-align: center;
+    text-decoration: underline;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+}
+.col p{
+    text-align: justify;
+    padding: 10px;
+}
+
+.input{
+    width: 100%;
+    margin: 10px;
+}
+button{
+    background-color: black;
+    color: blanchedalmond;
+    padding: 5px;
+    width: 100%;
+    cursor: pointer;
+}
+#Works{
+    background-color: rgb(247, 155, 114);
+    color: beige;
+    padding: 10px;
+}
+h3{
+    color: rgb(42, 71, 89);
+}
+Video{
+    padding: 10px;
+    background-color: rgb(247, 155, 114);
+}
+.video{
+    background-color:rgb(221, 221, 221);
+}
+#quotes img{
+    width: 600px;
+    height: 500px;
+    margin-left: 80px;
+    padding: 5px;
+}
+#about{
+    background-color: rgb(247, 155, 114);
+   
+h3{
+    color: blanchedalmond;
+}
+    
+}
+.nav{
+background-color: rgb(225, 216, 235);
+}
+.about-image img{
+    margin-left: 400px;
+    margin-top: 100px;
+}
